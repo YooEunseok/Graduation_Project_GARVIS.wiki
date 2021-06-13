@@ -21,5 +21,5 @@
 [firebase]: https://github.com/YooEunseok/Graduation_Project_Final/wiki/Firebase
 [chat_struct]: https://github.com/YooEunseok/Graduation_Project_Final/wiki/Chatbot-Structure
 [chat_process]: https://github.com/YooEunseok/Graduation_Project_Final/wiki/Chatbot-Process
-[dialog]: https://github.com/YooEunseok/Graduation_Project_Final/Dialogflow
-[java]: https://github.com/YooEunseok/Graduation_Project_Final/JavaMail-API
+[dialog]: https://github.com/YooEunseok/Graduation_Project_Final/wiki/Dialogflow
+[java]: https://github.com/YooEunseok/Graduation_Project_Final/wiki/JavaMail-API
